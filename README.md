@@ -1,14 +1,15 @@
-# CHIWork 2026 Workshop — Submission Templates
+# CHIWORK '26 Workshop — Submission Templates
 
 **Workshop:** Interrogating GenAI Augmentation for CHIworkers: Strategies for Professional Autonomy and Accountability
-**Date:** June 22, 2026 (Monday) — CHIWork 2026, Linz, Austria
-**Workshop website:** [chiwork-ai.hauke.haus](https://chiwork-ai.hauke.haus/)
+**Date:** June 22, 2026 (Monday) — CHIWORK 2026, Linz, Austria
+**Website:** [chiwork-ai.hauke.haus](https://chiwork-ai.hauke.haus/)
+**Workshop DOI:** [10.1145/3805029.3818271](https://doi.org/10.1145/3805029.3818271)
 
 ---
 
 ## Templates on Overleaf
 
-The easiest way to get started is to open the template directly on Overleaf:
+Easiest path: open the template on Overleaf and copy it into your own project.
 
 **[Open on Overleaf](https://www.overleaf.com/read/hynbqncqcysr#918a80)** — contains both Track 1 and Track 2 templates, pre-configured and ready to use.
 
@@ -21,30 +22,55 @@ The easiest way to get started is to open the template directly on Overleaf:
 For researchers presenting an argument, critique, or finding related to GenAI use in HCI practice.
 
 - **Length:** Up to 4 pages including references
-- **Format:** ACM sigconf
-- **Review:** Light peer review by the organizing committee
-- **Publication:** Submit to arXiv after acceptance (instructions on workshop website)
+- **Format:** ACM `sigconf` two-column
+- **Review:** Light peer review by the organizing committee (not blind)
+- **Publication:** Authors upload the camera-ready PDF to **arXiv** after acceptance
 - **At the workshop:** 5-minute lightning talk + 3 slides
 
 ### Track 2 — AI Disclosure Statements
 
 For practitioners, industry professionals, and researchers who want to share a reflexive account of GenAI use in their daily HCI work. No research contribution required.
 
-- **Length:** 1 page or a short paragraph — your choice
-- **This template is optional** — any readable format is accepted
-- **Pseudonymous submissions accepted**
-- **At the workshop:** Publicly shared and discussed in working groups
+- **Length:** A short paragraph up to 2 pages — your choice
+- This LaTeX template is optional; any readable format is accepted
+- Pseudonymous and "keep private" submissions accepted
+- **Encouraged after acceptance:** upload your PDF to a public science repository (OSF, figshare, or GitHub) next to the work you are disclosing about
+
+---
+
+## Camera-ready / arXiv instructions for Track 1
+
+Each Track 1 author is responsible for posting their accepted paper to **arXiv** (this is our open-access proceedings — there is no separate proceedings server).
+
+1. Make any final revisions to your `.tex` source.
+2. Compile and check the PDF.
+3. (Optional) After uploading to arXiv, paste your arXiv ID into `\newcommand{\workshopArxiv}{}` in the preamble (e.g. `{2607.01234}`). The note printed after `\maketitle` will then display the arXiv link automatically. Recompile and re-upload to arXiv if you want this baked into the final PDF.
+4. Email the workshop chairs ([hgs52@cornell.edu](mailto:hgs52@cornell.edu)) with your arXiv link so we list it on the [Papers page](https://chiwork-ai.hauke.haus/papers.html).
+
+The workshop venue (CHIWORK '26 Workshop) and the workshop-proposal citation are already wired into the template — they print in the conference info and in the `\workshopNote` block on the first page.
+
+---
+
+## Public disclosure recommendation for Track 2
+
+We recommend that accepted disclosure authors upload their final PDF to a public science repository (e.g. [OSF](https://osf.io), [figshare](https://figshare.com), or a GitHub repository). Place it **next to the work you are disclosing about**, so the disclosure is visible to readers of that work. This treats the disclosure as a situated companion document rather than a one-time submission.
+
+Email [hgs52@cornell.edu](mailto:hgs52@cornell.edu) with the link and we will list it on the workshop site (or list it as anonymous / keep it private, per your choice).
 
 ---
 
 ## Workshop citation
 
-The `references.bib` file includes a pre-populated entry for the workshop proposal. Cite it as `\cite{sandhaus2026interrogating}`. The DOI/arXiv link will be updated once the proposal is published.
+The `references.bib` file includes the workshop proposal entry (with DOI). Cite it as `\cite{sandhaus2026interrogating}`.
+
+### Plain text
+
+> Hauke Sandhaus, Kashif Imteyaz, Mohammed Almutairi, Pooja Prajod, Divya Ramesh, Saiph Savage, Qian Yang, and Michael Muller. 2026. Interrogating GenAI Augmentation for CHIworkers: Strategies for Professional Autonomy and Accountability. In *Adjunct Proceedings of the 5th Annual Symposium on Human-Computer Interaction for Work (CHIWORK '26), June 22–25, 2026, Linz, Austria*. ACM, New York, NY, USA. https://doi.org/10.1145/3805029.3818271
 
 ---
 
 ## Contact
 
-- General: [hgs52@cornell.edu](mailto:hgs52@cornell.edu) (Hauke Sandhaus, Lead Facilitator)
+- General: [hgs52@cornell.edu](mailto:hgs52@cornell.edu) (Hauke Sandhaus, Web/Lead Facilitator)
 - Paper review: [Pooja.Prajod@cwi.nl](mailto:Pooja.Prajod@cwi.nl) (Pooja Prajod, Paper Chair)
 - Remote/hybrid: [malmutai@nd.edu](mailto:malmutai@nd.edu) (Mohammed Almutairi, Remote Track)

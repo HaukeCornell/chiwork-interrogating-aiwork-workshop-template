@@ -5,25 +5,37 @@
 %%    Strategies for Professional Autonomy and Accountability"
 %%
 %% Workshop website: https://chiwork-ai.hauke.haus/
-%% Workshop day: June 22, 2026 — Linz, Austria
+%% Workshop day:     June 22, 2026 — Linz, Austria
+%% Workshop DOI:     10.1145/3805029.3818271
 %%
-%% INSTRUCTIONS
+%% ─────────────────────────────────────────────────────────────
+%% AUTHOR INSTRUCTIONS
 %% ─────────────────────────────────────────────────────────────
 %% A short paragraph is all that is required.
 %% This template provides a structured framework if you want
 %% to go deeper — use as much or as little as you like.
+%% This template is OPTIONAL — you may submit any readable format.
 %%
-%% This template is optional. You may submit a plain PDF,
-%% a Word document, or any readable format.
+%% AFTER ACCEPTANCE — recommended public disclosure (encouraged):
+%%   Upload your final PDF to a public science repository
+%%   (e.g., OSF https://osf.io, figshare https://figshare.com,
+%%   or a GitHub repo). Place it next to the work you are
+%%   disclosing about, so the disclosure is visible to readers
+%%   of that work. Then email Hauke (hgs52@cornell.edu) with
+%%   the link and we will list it on the workshop website.
 %% ─────────────────────────────────────────────────────────────
 
 \documentclass[sigconf]{acmart}
 
+%% Suppress ACM reference block (no per-disclosure DOI is assigned).
 \settopmatter{printacmref=false}
 \renewcommand\footnotetextcopyrightpermission[1]{}
 \pagestyle{plain}
 
-\acmConference[CHIWork '26]{CHIWork '26 Workshop: Interrogating GenAI Augmentation for CHIworkers}{June 22, 2026}{Linz, Austria}
+%% ── Workshop venue metadata (do not modify) ──────────────────
+\acmConference[CHIWORK '26 Workshop]{%
+  CHIWORK '26 Workshop: Interrogating GenAI Augmentation for CHIworkers}{%
+  June 22, 2026}{Linz, Austria}
 \acmYear{2026}
 
 %% ── Formatting helpers ────────────────────────────────────────
@@ -59,8 +71,11 @@
 %% ─────────────────────────────────────────────────────────────
 \begin{quote}
 \small\itshape
-This disclosure was submitted to the CHIWork 2026 workshop
-\emph{Interrogating GenAI Augmentation for CHIworkers}~\cite{sandhaus2026interrogating}.
+This disclosure was prepared for the CHIWORK '26 Workshop
+\emph{Interrogating GenAI Augmentation for CHIworkers:
+Strategies for Professional Autonomy and Accountability}
+(June 22, 2026, Linz, Austria). Workshop proposal:
+\cite{sandhaus2026interrogating}, \href{https://doi.org/10.1145/3805029.3818271}{doi.org/10.1145/3805029.3818271}.
 We ask: What do you use AI for? What feels right? What feels wrong?
 When do you stop? A short paragraph is enough; the framework below
 is there if you want to go deeper.
@@ -164,9 +179,9 @@ This helps us form working groups around shared themes.}
 
 %% ─────────────────────────────────────────────────────────────
 \bibliographystyle{ACM-Reference-Format}
-% \bibliography{references}
+\bibliography{references}
 %% The workshop proposal is pre-populated in references.bib
-%% as \cite{sandhaus2026interrogating}. You may cite it if useful.
+%% as \cite{sandhaus2026interrogating}.
 %% ─────────────────────────────────────────────────────────────
 
 \end{document}

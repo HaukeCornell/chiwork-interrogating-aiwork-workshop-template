@@ -5,17 +5,25 @@
 %%    Strategies for Professional Autonomy and Accountability"
 %%
 %% Workshop website: https://chiwork-ai.hauke.haus/
-%% Workshop day: June 22, 2026 — Linz, Austria
+%% Workshop day:     June 22, 2026 — Linz, Austria
+%% Workshop DOI:     10.1145/3805029.3818271
 %%
-%% INSTRUCTIONS
 %% ─────────────────────────────────────────────────────────────
-%% - Maximum 4 pages including references
-%% - Use this template as-is; do not change fonts, margins, or class options
-%% - After acceptance, submit to arXiv and add the arXiv ID to the
-%%   \workshopNote command below before your final upload
-%% - Submit the PDF via the workshop Google Form (link on website)
+%% AUTHOR INSTRUCTIONS — CAMERA-READY / arXiv VERSION
+%% ─────────────────────────────────────────────────────────────
+%%  1. Maximum 4 pages including references.
+%%  2. Use this template as-is; do not change fonts, margins,
+%%     or class options.
+%%  3. Fill in your title, authors, abstract, and content.
+%%  4. The workshop is already cited in \workshopNote and via the
+%%     acmConference/title footnote — do NOT remove these.
+%%  5. After uploading the camera-ready PDF to arXiv, paste your
+%%     arXiv ID into the \workshopArxiv command below (in the
+%%     preamble) so it appears in the printed note.
+%%  6. Email Hauke (hgs52@cornell.edu) with your arXiv link so we
+%%     can list your paper on the workshop website.
 %%
-%% TOPICS (position papers should engage with at least one):
+%% TOPICS (engage with at least one):
 %%   • AI dependency & de-skilling in HCI work
 %%   • Accountability & ownership in AI-augmented workflows
 %%   • Ethical commitments, empathy, and co-thinking
@@ -25,28 +33,35 @@
 
 \documentclass[sigconf]{acmart}
 
-%% Strip ACM rights block (not applicable for workshop arXiv papers)
+%% Suppress the ACM reference block: position papers do not have
+%% their own ACM DOI/ISBN (they are arXiv preprints).
 \settopmatter{printacmref=false}
 \renewcommand\footnotetextcopyrightpermission[1]{}
 \pagestyle{plain}
 
-%% Workshop conference metadata
-\acmConference[CHIWork '26]{CHIWork '26 Workshop: Interrogating GenAI Augmentation for CHIworkers}{June 22, 2026}{Linz, Austria}
+%% ── Workshop venue metadata (do not modify) ──────────────────
+\acmConference[CHIWORK '26 Workshop]{%
+  CHIWORK '26 Workshop: Interrogating GenAI Augmentation for CHIworkers}{%
+  June 22, 2026}{Linz, Austria}
 \acmYear{2026}
 
-%% ── Workshop identification note ──────────────────────────────
-%% This command prints a note identifying this as a workshop submission.
-%% Before uploading to arXiv, replace "arXiv:XXXX.XXXXX" with your ID.
+%% ── Your arXiv ID (fill in AFTER uploading to arXiv) ─────────
+%% Example: \newcommand{\workshopArxiv}{2607.01234}
+%% Leave empty until your arXiv upload is complete.
+\newcommand{\workshopArxiv}{}
+
+%% ── Workshop identification note (do not modify; \workshopNote
+%%     is printed on the first page right after \maketitle) ────
 \newcommand{\workshopNote}{%
   \begin{quote}
     \small\itshape
-    This position paper is submitted to the CHIWork 2026 Workshop:
+    This position paper was presented at the CHIWORK '26 Workshop
     \emph{Interrogating GenAI Augmentation for CHIworkers:
     Strategies for Professional Autonomy and Accountability}
-    (June 22, 2026, Linz, Austria).
-    Workshop proposal: \cite{sandhaus2026interrogating}.
-    %% Uncomment and fill in after arXiv upload:
-    %% arXiv preprint: arXiv:XXXX.XXXXX
+    (June 22, 2026, Linz, Austria). Workshop proposal:
+    \cite{sandhaus2026interrogating}, \href{https://doi.org/10.1145/3805029.3818271}{doi.org/10.1145/3805029.3818271}.%
+    \ifx\workshopArxiv\empty\else\ arXiv preprint:
+      \href{https://arxiv.org/abs/\workshopArxiv}{arXiv:\workshopArxiv}.\fi
   \end{quote}%
 }
 
@@ -108,9 +123,10 @@ Situate your position in relevant prior work. You do not need a
 comprehensive literature review—this is a position paper, not a full
 paper. Cite the work that most directly motivates your argument.
 
-You might engage with themes from the workshop such as:
+You might engage with themes from the workshop~\cite{sandhaus2026interrogating}
+such as:
 \begin{itemize}
-  \item AI dependency and de-skilling \cite{sandhaus2026interrogating}
+  \item AI dependency and de-skilling
   \item The accountability gap in AI-augmented workflows
   \item Tensions between efficiency and deep work
   \item Soft resistance and alternative practices
