@@ -44,10 +44,19 @@ Each Track 1 author is responsible for posting their accepted paper to **arXiv**
 
 1. Make any final revisions to your `.tex` source.
 2. Compile and check the PDF.
-3. (Optional) After uploading to arXiv, paste your arXiv ID into `\newcommand{\workshopArxiv}{}` in the preamble (e.g. `{2607.01234}`). The note printed after `\maketitle` will then display the arXiv link automatically. Recompile and re-upload to arXiv if you want this baked into the final PDF.
+3. Upload the PDF to [arXiv](https://arxiv.org).
 4. Email the workshop chairs ([hgs52@cornell.edu](mailto:hgs52@cornell.edu)) with your arXiv link so we list it on the [Papers page](https://chiwork-ai.hauke.haus/papers.html).
 
 The workshop venue (CHIWORK '26 Workshop) and the workshop-proposal citation are already wired into the template — they print in the conference info and in the `\workshopNote` block on the first page.
+
+### Already started from an earlier template version?
+
+We added the official workshop DOI on **2026-05-27**. If you started from an earlier version of this template, please update **two things** before submitting your camera-ready:
+
+1. **`references.bib`** — replace the `sandhaus2026interrogating` entry with the latest from this repo (now includes DOI, ISBN, and the full ACM `booktitle`).
+2. **`\workshopNote`** in `track1-position-paper.tex` (or the intro quote in `track2-ai-disclosure.tex`) — replace with the latest definition. The current one is simpler and avoids a column-overflow we had with the inline DOI URL.
+
+Easiest: copy the latest `references.bib` and the `\workshopNote` / intro quote block from this repo (or the Overleaf template) into your project.
 
 ---
 

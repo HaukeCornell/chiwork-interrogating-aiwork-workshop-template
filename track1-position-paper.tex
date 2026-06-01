@@ -11,17 +11,21 @@
 %% ─────────────────────────────────────────────────────────────
 %% AUTHOR INSTRUCTIONS — CAMERA-READY / arXiv VERSION
 %% ─────────────────────────────────────────────────────────────
+%%  IF YOU STARTED FROM AN EARLIER VERSION OF THIS TEMPLATE,
+%%  please replace your `\workshopNote` definition and
+%%  `references.bib` entry with the latest from
+%%  https://github.com/HaukeCornell/chiwork-interrogating-aiwork-workshop-template
+%%  (the workshop now has a DOI: 10.1145/3805029.3818271).
+%%
 %%  1. Maximum 4 pages including references.
 %%  2. Use this template as-is; do not change fonts, margins,
 %%     or class options.
 %%  3. Fill in your title, authors, abstract, and content.
-%%  4. The workshop is already cited in \workshopNote and via the
-%%     acmConference/title footnote — do NOT remove these.
-%%  5. After uploading the camera-ready PDF to arXiv, paste your
-%%     arXiv ID into the \workshopArxiv command below (in the
-%%     preamble) so it appears in the printed note.
-%%  6. Email Hauke (hgs52@cornell.edu) with your arXiv link so we
-%%     can list your paper on the workshop website.
+%%  4. The workshop is already cited in \workshopNote and via
+%%     the acmConference setup — do NOT remove these.
+%%  5. Upload your camera-ready PDF to arXiv.
+%%  6. Email Hauke (hgs52@cornell.edu) with your arXiv link so
+%%     we can list your paper on the workshop website.
 %%
 %% TOPICS (engage with at least one):
 %%   • AI dependency & de-skilling in HCI work
@@ -45,13 +49,10 @@
   June 22, 2026}{Linz, Austria}
 \acmYear{2026}
 
-%% ── Your arXiv ID (fill in AFTER uploading to arXiv) ─────────
-%% Example: \newcommand{\workshopArxiv}{2607.01234}
-%% Leave empty until your arXiv upload is complete.
-\newcommand{\workshopArxiv}{}
-
 %% ── Workshop identification note (do not modify; \workshopNote
 %%     is printed on the first page right after \maketitle) ────
+%% The workshop DOI is carried by \cite{sandhaus2026interrogating}
+%% via the bibliography — no inline URL needed (avoids overflow).
 \newcommand{\workshopNote}{%
   \begin{quote}
     \small\itshape
@@ -59,9 +60,7 @@
     \emph{Interrogating GenAI Augmentation for CHIworkers:
     Strategies for Professional Autonomy and Accountability}
     (June 22, 2026, Linz, Austria). Workshop proposal:
-    \cite{sandhaus2026interrogating}, \href{https://doi.org/10.1145/3805029.3818271}{doi.org/10.1145/3805029.3818271}.%
-    \ifx\workshopArxiv\empty\else\ arXiv preprint:
-      \href{https://arxiv.org/abs/\workshopArxiv}{arXiv:\workshopArxiv}.\fi
+    \cite{sandhaus2026interrogating}.
   \end{quote}%
 }
 
